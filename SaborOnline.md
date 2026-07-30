@@ -12,6 +12,6 @@ Adicionalmente, la tienda quiere ofrecer una suscripción mensual: una 'caja gou
 que llega a domicilio con una selección de productos de temporada.
 
 ## Changelog (Control de cambios) ver *0.1.0* 
-- creación e inicialización del proyecto
-- estructuración de paquetes (data, ui, viewmodel)
-- subida del proyecto a GitHub
+30/07/2026 - creación e inicialización del proyecto
+30/07/2026 - estructuración de paquetes (data, ui, viewmodel)
+30/07/2026 - subida del proyecto a GitHub
