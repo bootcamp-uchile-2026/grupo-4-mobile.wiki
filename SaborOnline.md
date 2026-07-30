@@ -11,7 +11,7 @@ informar esto claramente para evitar frustraciones al recibir el pedido.
 Adicionalmente, la tienda quiere ofrecer una suscripción mensual: una 'caja gourmet' curada
 que llega a domicilio con una selección de productos de temporada.
 
-##Changelog (Control de cambios) ver *0.1.0* 
+## Changelog (Control de cambios) ver *0.1.0* 
 - creación e inicialización del proyecto
 - estructuración de paquetes (data, ui, viewmodel)
 - subida del proyecto a GitHub
