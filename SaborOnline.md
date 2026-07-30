@@ -1,6 +1,7 @@
 #SaborOnline 
 
-## Descripción del proyecto: es la tienda online ficticia de 6 productores artesanales de la zona central de
+## Descripción del proyecto 
+es la tienda online ficticia de 6 productores artesanales de la zona central de
 Chile. Cada productor tiene entre 5 y 15 productos únicos. El público objetivo es el
 consumidor gourmet: personas que valoran la calidad, la procedencia y la historia de lo que
 comen.
