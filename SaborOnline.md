@@ -14,4 +14,5 @@ que llega a domicilio con una selección de productos de temporada.
 ## Changelog (Control de cambios) ver *0.1.0* 
 30/07/2026 - creación e inicialización del proyecto
 30/07/2026 - estructuración de paquetes (data, ui, viewmodel)
-30/07/2026 - subida del proyecto a GitHub
+30/07/2026 - descripción del proyecto en la wiki
+09/08/2026 - subida del proyecto a GitHub con los package data, viewmodel y ui
