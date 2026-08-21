@@ -1,4 +1,4 @@
-# SaborOnline 
+# LaSobremesa 
 
 ## Descripción del proyecto 
 es la tienda online ficticia de 6 productores artesanales de la zona central de
@@ -16,5 +16,7 @@ que llega a domicilio con una selección de productos de temporada.
 30/07/2026 - estructuración de paquetes (data, ui, viewmodel)
 30/07/2026 - descripción del proyecto en la wiki
 09/08/2026 - subida del proyecto a GitHub con los package data, viewmodel y ui
+21/08/2026 - cambio de nombre de "SaborOnline" a "LaSobremesa"
+21/08/2026 - subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen)
 16/08/2026 - subida a github de la aplicación SaborOnline con el menú de la primera pantalla
 19/08/2026 - subida de 5 pantallas del menu bottombar y diseñada la pantalla de mi cuenta
