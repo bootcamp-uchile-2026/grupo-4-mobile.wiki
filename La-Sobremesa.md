@@ -20,3 +20,4 @@ que llega a domicilio con una selección de productos de temporada.
 19/08/2026 - subida de 5 pantallas del menu bottombar y diseñada la pantalla de mi cuenta
 21/08/2026 - cambio de nombre de "SaborOnline" a "LaSobremesa"
 21/08/2026 - subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen)
+24/08/2026 - subida de la app con imagenes y todas las pantallas del bottombar
