@@ -22,3 +22,4 @@ que llega a domicilio con una selección de productos de temporada.
 21/08/2026 - subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen)
 24/08/2026 - subida de la app con imagenes y todas las pantallas del bottombar
 26/08/2026 - comentarios y nuevo logo provisorio app LaSobremesa hito 1
+15/09/2026 - cambio de topbar y bottombar segun los wireframe
