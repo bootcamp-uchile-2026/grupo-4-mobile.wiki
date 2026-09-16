@@ -23,3 +23,4 @@ que llega a domicilio con una selección de productos de temporada.
 24/08/2026 - subida de la app con imagenes y todas las pantallas del bottombar
 26/08/2026 - comentarios y nuevo logo provisorio app LaSobremesa hito 1
 15/09/2026 - cambio de topbar y bottombar segun los wireframe
+16/09/2026 - cambio de barra superior para que se muestre de forma rotable en lugar de subpagina
