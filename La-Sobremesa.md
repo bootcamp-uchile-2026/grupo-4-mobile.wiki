@@ -26,3 +26,5 @@ que llega a domicilio con una selección de productos de temporada.
 16/09/2026 - cambio de bottombar para que se vean las pantallas como subpagina
 17/09/2026 - elaboracion de la pantalla de productos
 27/09/2026 - subida de imagenes de la app a figma
+29/09/2026 - se crean repository de producto y productor
+01/10/2026 - elaboracion de la pantalla detalle de productos
