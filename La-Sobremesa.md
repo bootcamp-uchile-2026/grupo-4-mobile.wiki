@@ -30,3 +30,4 @@ que llega a domicilio con una selección de productos de temporada.
 01/10/2026 - elaboracion de la pantalla detalle de productos
 03/10/2026 - edicion de la pagina "carrito" segun los wireframe
 04/10/2026 - se definieron colors y theme que fueron entregados por el grupo
+09/10/2026 - se agrega tipografia y logo
