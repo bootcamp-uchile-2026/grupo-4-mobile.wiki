@@ -20,7 +20,7 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla (382fe3b)
 - 2026/08/19 Subida de 5 pantallas del menu bottombar y diseñada la pantalla de mi cuenta (#5181723)
 - 2026/08/21 Cambio de nombre de "SaborOnline" a "LaSobremesa"
-- 2026/08/21 Subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen) #
+- 2026/08/21 Subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen) [#bf5fef4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/bf5fef467ef06c48c111d404d0b8388221e9173f)
 - 2026/08/24 Subida de la app con imagenes y todas las pantallas del bottombar #
 - 2026/08/26 Comentarios y nuevo logo provisorio app LaSobremesa hito 1 
 - 2026/09/15 Cambio de topbar y bottombar segun los wireframe
