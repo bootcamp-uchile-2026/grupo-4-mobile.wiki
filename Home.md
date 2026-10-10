@@ -16,14 +16,16 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/07/30 Creación e inicialización del proyecto
 - 2026/07/30 Estructuración de paquetes (data, ui, viewmodel)
 - 2026/07/30 Descripción del proyecto en la wiki
-- 2026/08/09 Subida del proyecto a GitHub con los package data, viewmodel y ui #
-- 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla (382fe3b)
+- 2026/08/09 Subida del proyecto a GitHub con los package data, viewmodel y ui 
+- 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla (#382fe3b)
 - 2026/08/19 Subida de 5 pantallas del menu bottombar y diseñada la pantalla de mi cuenta (#5181723)
+
 - 2026/08/21 Cambio de nombre de "SaborOnline" a "LaSobremesa"
 - 2026/08/21 Subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen) [#bf5fef4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/bf5fef467ef06c48c111d404d0b8388221e9173f)
 - 2026/08/24 Subida de la app con imagenes y todas las pantallas del bottombar [#0d84cbb] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/7afb7f1203cb80ac32119f537ed17ff06420bf7d)
 - 2026/08/26 Comentarios y nuevo logo provisorio app LaSobremesa hito 1 [#2bfd448] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/2bfd448113c5c4272efda2578f3c002fe0fcba16)
-- 2026/08/26 Subida de la version Hito1 laSobremesa [#e955f2a] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/e955f2a251c9dc8ed1dbfede6aa74c35c6c55ed0)
+- 2026/08/26 Subida de la version *Hito1* laSobremesa [#e955f2a] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/e955f2a251c9dc8ed1dbfede6aa74c35c6c55ed0)
+
 - 2026/09/15 Cambio de topbar y bottombar segun los wireframe
 - 2026/09/16 Cambio de bottombar para que se vean las pantallas como subpagina
 - 2026/09/17 Elaboracion de la pantalla de productos
@@ -36,7 +38,7 @@ que llega a domicilio con una selección de productos de temporada.
 [#e073e24] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/e073e245e53cfad1a1e1db4fd4882537186c8db4)
 [#667bd63] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/667bd638f58dc4b91bf41814e0d879c56da95782)
 - 2026/10/08 App con repository, colores y pantallas nuevas (#0da2d8a) (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/0da2d8a1b6f8dd80ffd6d7df54285621da6558dc)
-- 2026/10/09 Se agrega tipografia y logo
+- 2026/10/09 Se agrega tipografia y logo segun wireframe
 - 2026/10/10 Se termino de aplicar modo dark y light a la aplicacion
 - 2026/10/10 
 
