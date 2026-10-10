@@ -39,5 +39,5 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/08 App con repository, colores y pantallas nuevas (#0da2d8a) (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/0da2d8a1b6f8dd80ffd6d7df54285621da6558dc)
 - 2026/10/09 Se agrega tipografía y logo según wireframe
 - 2026/10/10 Se termina de aplicar modo dark y light a la aplicación
-- 2026/10/10 
+- 2026/10/10 **Subida de la versión Hito2 LaSobremesa**
 
