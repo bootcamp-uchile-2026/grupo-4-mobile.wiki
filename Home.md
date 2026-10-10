@@ -13,14 +13,12 @@ que llega a domicilio con una selección de productos de temporada.
 
 # Changelog
 
-- 2026/10/10 Se incorpora la funcionalidad de ..... (# commit)
-
 - 2026/07/30 Creación e inicialización del proyecto
 - 2026/07/30 Estructuración de paquetes (data, ui, viewmodel)
 - 2026/07/30 Descripción del proyecto en la wiki
 - 2026/08/09 Subida del proyecto a GitHub con los package data, viewmodel y ui #
-- 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla #
-- 2026/08/19 Subida de 5 pantallas del menu bottombar y diseñada la pantalla de mi cuenta #
+- 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla (# 382fe3b)
+- 2026/08/19 Subida de 5 pantallas del menu bottombar y diseñada la pantalla de mi cuenta (# 5181723)
 - 2026/08/21 Cambio de nombre de "SaborOnline" a "LaSobremesa"
 - 2026/08/21 Subida del proyecto LaSobremesa a github - con diseño de pantalla segun wireframe (de accountscreen) #
 - 2026/08/24 Subida de la app con imagenes y todas las pantallas del bottombar #
@@ -33,6 +31,7 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/01 Elaboracion de la pantalla detalle de productos
 - 2026/10/03 Edicion de la pagina "carrito" segun los wireframe
 - 2026/10/04 Se definieron colors y theme que fueron entregados por el grupo
+- 2026/10/08 App con repository, colores y pantallas nuevas (# 0da2d8a)
 - 2026/10/09 Se agrega tipografia y logo
 - 2026/10/10 Se termino de aplicar modo dark y light a la aplicacion
 - 2026/10/10 
