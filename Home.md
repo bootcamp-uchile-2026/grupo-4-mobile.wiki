@@ -17,9 +17,8 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/07/30 Estructuración de paquetes (data, ui, viewmodel)
 - 2026/07/30 Descripción del proyecto en la wiki
 - 2026/08/09 Subida del proyecto a GitHub con los package data, viewmodel y ui 
-- 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla (#382fe3b)
-- 2026/08/19 Subida de 5 pantallas del menú bottombar y diseñada la pantalla de mi cuenta (#5181723)
-
+- 2026/08/16 Subida a github de la aplicación SaborOnline con el menú de la primera pantalla [#382fe3b] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/382fe3bb2e6df6ac350eabb4994a9780b7462484)
+- 2026/08/19 Subida de 5 pantallas del menú bottombar y diseñada la pantalla de mi cuenta [#5181723] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/518172342330c899485870bf2375f811d9111c2a)
 - 2026/08/21 Cambio de nombre de "SaborOnline" a "LaSobremesa"
 - 2026/08/21 Subida del proyecto LaSobremesa a github - con diseño de pantalla según wireframe (de accountscreen) [#bf5fef4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/bf5fef467ef06c48c111d404d0b8388221e9173f)
 - 2026/08/24 Subida de la app con imágenes y todas las pantallas del bottombar [#0d84cbb] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/7afb7f1203cb80ac32119f537ed17ff06420bf7d)
