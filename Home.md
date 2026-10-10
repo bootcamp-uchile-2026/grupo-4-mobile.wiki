@@ -31,7 +31,7 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/01 Elaboracion de la pantalla detalle de productos
 - 2026/10/03 Edicion de la pagina "carrito" segun los wireframe
 - 2026/10/04 Se definieron colors y theme que fueron entregados por el grupo
-- 2026/10/08 App con repository, colores y pantallas nuevas (#0da2d8a)
+- 2026/10/08 App con repository, colores y pantallas nuevas (#0da2d8a) https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/0da2d8a1b6f8dd80ffd6d7df54285621da6558dc
 - 2026/10/09 Se agrega tipografia y logo
 - 2026/10/10 Se termino de aplicar modo dark y light a la aplicacion
 - 2026/10/10 
