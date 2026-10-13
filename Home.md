@@ -40,5 +40,6 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/09 Se crea carpeta res/font con los poppins obtenidos de google font
 - 2026/10/09 Se agrega tipografía y logo según wireframe
 - 2026/10/10 Se termina de aplicar modo dark y light a la aplicación
-- 2026/10/10 **Subida de la versión Hito2 LaSobremesa** [#c9136c4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/c9136c4c89bd38ddfd1161eebc5f9d72a715262e)
-
+- 2026/10/10 Subida del avance versión Hito2 LaSobremesa  [#c9136c4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/c9136c4c89bd38ddfd1161eebc5f9d72a715262e)
+- 2026/10/12 se agrega shapes segun wireframe
+- 2026/10/13 se crea ppt para la presentacion del hito
