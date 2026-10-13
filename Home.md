@@ -43,4 +43,4 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/10 Subida del avance versión Hito2 LaSobremesa  [#c9136c4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/c9136c4c89bd38ddfd1161eebc5f9d72a715262e)
 - 2026/10/12 se agrega shapes segun wireframe
 - 2026/10/13 se crea ppt para la presentacion del hito
-- 2026/10/13 **hito 2 App LaSobremesa** : subida actualización theme [2b5e63f] (2b5e63f7c3bf2557d4d3d49f0cca40ebd305a2a3)
+- 2026/10/13 **hito 2 App LaSobremesa** : subida actualización theme [2b5e63f] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/2b5e63f7c3bf2557d4d3d49f0cca40ebd305a2a3)
