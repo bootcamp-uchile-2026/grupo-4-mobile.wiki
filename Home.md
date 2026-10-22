@@ -48,3 +48,4 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/21 se creo el data model segun backend con todas las tablas de la base de datos
 - 2026/10/21 se crea data network con LaSobremesaApiService y retrofitclient para preparar conexion con la api
 - 2026/10/21 integracion de productos con la api
+- 2026/10/22 integracion de detalle de productos con la api
