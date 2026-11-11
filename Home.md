@@ -41,12 +41,16 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/10/09 Se agrega tipografía y logo según wireframe
 - 2026/10/10 Se termina de aplicar modo dark y light a la aplicación
 - 2026/10/10 Subida del avance versión Hito2 LaSobremesa  [#c9136c4] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/c9136c4c89bd38ddfd1161eebc5f9d72a715262e)
-- 2026/10/12 se agrega shapes segun wireframe
+- 2026/10/12 se agrega shapes según wireframe
 - 2026/10/13 se crea ppt para la presentacion del hito
 - 2026/10/13 **hito 2 App LaSobremesa** : subida actualización theme [2b5e63f] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/2b5e63f7c3bf2557d4d3d49f0cca40ebd305a2a3)
-- 2026/10/20 se crea menu hamburguesa
+- 2026/10/20 se crea menú hamburguesa
 - 2026/10/21 se creo el data model segun backend con todas las tablas de la base de datos
-- 2026/10/21 se crea data network con LaSobremesaApiService y retrofitclient para preparar conexion con la api
-- 2026/10/21 integracion de productos con la api
-- 2026/10/22 integracion de detalle de productos con la api
-- 2026/10/23 integracion de carrito con la api, pendiente conexion con backend
+- 2026/10/21 se crea data network con LaSobremesaApiService y retrofitclient para preparar conexión con la api
+- 2026/10/21 integración de productos con la api
+- 2026/10/22 integración de detalle de productos con la api
+- 2026/10/23 integración de carrito con la api, pendiente conexión con backend
+- 2026/11/01 se implementan Mapper  de network
+- 2026/11/04 elaboración de la pantalla Mi cuenta resumen
+- 2026/11/07 elaboración de la pantalla Mi cuenta pedidos
+- 2026/11/10 elaboración de la pantalla Mi cuenta detalle pedidos
