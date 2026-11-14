@@ -26,7 +26,7 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/08/26 **Subida de la versión Hito1 LaSobremesa** [#e955f2a] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/e955f2a251c9dc8ed1dbfede6aa74c35c6c55ed0)
 
 - 2026/09/15 Cambio de topbar y bottombar según los wireframe
-- 2026/09/16 Cambio de bottombar para que se vean las pantallas como subpagina
+- 2026/09/16 Cambio de bottombar para que se vean las pantallas como subpágina
 - 2026/09/17 Elaboración de la pantalla de productos
 - 2026/09/27 Subida de imágenes de la app a figma
 - 2026/09/29 Se crean repository de producto y productor
@@ -54,3 +54,6 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/11/04 elaboración de la pantalla Mi cuenta resumen
 - 2026/11/07 elaboración de la pantalla Mi cuenta pedidos
 - 2026/11/10 elaboración de la pantalla Mi cuenta detalle pedidos
+- 2026/11/13 elaboración de la pantalla Mi cuenta suscripción
+- 2026/11/14 elaboración de la pantalla Mi cuenta datos
+- 2026/11/14 se modifica menú hamburguesa
