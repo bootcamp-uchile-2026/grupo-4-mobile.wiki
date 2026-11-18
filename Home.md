@@ -57,3 +57,6 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/11/13 elaboración de la pantalla Mi cuenta suscripción
 - 2026/11/14 elaboración de la pantalla Mi cuenta datos
 - 2026/11/14 se modifica menú hamburguesa
+- 2026/11/17 api de productos se configura para obtener todos los productos
+- 2026/11/17 api detalle de productos, get por id para consultar el producto seleccionado
+- 2026/11/17 api del carrito, agregar productos al carrito y subtotal generales
