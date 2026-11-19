@@ -60,3 +60,5 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/11/17 api de productos se configura para obtener todos los productos
 - 2026/11/17 api detalle de productos, get por id para consultar el producto seleccionado
 - 2026/11/17 api del carrito, agregar productos al carrito, subtotal y total
+- 2026/11/18 api de las categorias para mostrarlas comno barra en los productos
+- 2026/10/13 **Subida hito 3 App LaSobremesa** [62f1296] (https://github.com/bootcamp-uchile-2026/grupo-4-mobile/commit/62f12967dcf6e2854c0f3e96e5a650a49424ac73)
