@@ -67,3 +67,4 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/12/05 elaboración proveedores desde pantalla inicio y menú más
 - 2026/12/05 productos favoritos del menú "mas"
 - 2026/12/05 productores del menú "mas"
+- 2026/12/12 conexion de reseñas de API con menu detalle de producto
