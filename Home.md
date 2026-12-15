@@ -67,11 +67,12 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/12/05 elaboración proveedores desde pantalla inicio y menú más
 - 2026/12/05 productos favoritos del menú "mas"
 - 2026/12/05 productores del menú "mas"
-- 2026/12/09 conexión de reseñas de API con menú detalle de producto
-- 2026/12/10 inicio de pantalla perfil para iniciar sesión con email, e ir a datos de micuenta y poder ver y/o editar
+- 2026/12/07 conexión de reseñas de API con menú detalle de producto
+- 2026/12/09 inicio de pantalla perfil para iniciar sesión con email, e ir a datos de micuenta y poder ver y/o editar
 - 2026/12/12 inicio pantalla crear cuenta de perfil 
 - 2026/12/14 se incorpora rut y fecha nacimiento a perfil en todas las pantallas anteriores, según indicaciones de UX/UI   
 - 2026/12/15 validaciones de número celular, rut, fecha nacimiento y password
+- 2026/12/15 validar que email y rut no estén registrados
 
 
 - 
