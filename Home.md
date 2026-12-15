@@ -73,6 +73,4 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/12/14 se incorpora rut y fecha nacimiento a perfil en todas las pantallas anteriores, según indicaciones de UX/UI   
 - 2026/12/15 validaciones de número celular, rut, fecha nacimiento y password
 - 2026/12/15 validar que email y rut no estén registrados
-
-
-- 
+- 2026/12/15 se incorpora origen, comuna y región a productores, según UX/UI, para mostrar en pantalla historia de productores
