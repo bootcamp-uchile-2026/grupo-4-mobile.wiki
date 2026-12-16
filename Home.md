@@ -74,3 +74,5 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/12/15 validaciones de número celular, rut, fecha nacimiento y password
 - 2026/12/15 validar que email y rut no estén registrados
 - 2026/12/15 se incorpora origen, comuna y región a productores, según UX/UI, para mostrar en pantalla historia de productores
+- 2026/12/16 se modifica pantalla inicio: elimina menú hamburguesa, cambia top bar con logo y a la izquierda acceso a MiCuenta y carrito, y se agrega barra de búsqueda.
+- 2026/12/16 se modifica acceso a direcciones según UX/UI
