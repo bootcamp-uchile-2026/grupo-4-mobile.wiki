@@ -77,5 +77,6 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/12/16 se modifica pantalla inicio: elimina menú hamburguesa, cambia top bar con logo y a la izquierda acceso a MiCuenta y carrito, y se agrega barra de búsqueda.
 - 2026/12/16 se modifica acceso a direcciones según UX/UI
 - 2026/12/16 acceso a direcciones y métodos de pago para verlo en el perfil del usuario
-- 2026/12/18 implementacion de Mis Pedidos y detalle de pedidos
-- 2026/12/19 implementacion de checkout
+- 2026/12/18 implementación de Mis Pedidos y detalle de pedidos
+- 2026/12/19 implementación de checkout
+- 2026/12/21 implementación de búsqueda de productos
