@@ -80,3 +80,4 @@ que llega a domicilio con una selección de productos de temporada.
 - 2026/12/18 implementación de Mis Pedidos y detalle de pedidos
 - 2026/12/19 implementación de checkout
 - 2026/12/21 implementación de búsqueda de productos
+- 2026/12/23 ajustes por cambios en swagger de productos, direcciones, proveedores y carrito
